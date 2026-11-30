@@ -1,0 +1,49 @@
+{
+ "started": "2026-11-30T00:53:13.954423+00:00",
+ "rpc_errors": 510,
+ "rpc_calls": 93914,
+ "logs": 6753,
+ "bets": 3079,
+ "tx": 3079,
+ "heads": 39091,
+ "pool_snaps": 2778,
+ "max_poll_gap_s": 14.58,
+ "max_block_lag": 32,
+ "price": {
+  "binance_vision": {
+   "msgs": 78658,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 7
+  },
+  "okx": {
+   "msgs": 6293,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 1015
+  },
+  "bybit": {
+   "msgs": 12830,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 928
+  },
+  "gate": {
+   "msgs": 5805,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 198
+  }
+ },
+ "errors": [],
+ "rounds_started": 69,
+ "run": "20261130T005313_3529",
+ "proxy": "0x0567f2323251f0aab15c8dfb1967e4e8a7d42aee",
+ "aggregator": "0xa6e8fee84f9bd528ad71917c9ddbb1fd3214f280",
+ "minutes": 345.0,
+ "ended": "2026-11-30T06:38:17.357183+00:00"
+}
