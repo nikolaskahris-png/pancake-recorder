@@ -1,0 +1,69 @@
+{
+ "started": "2026-12-08T00:48:30.653444+00:00",
+ "rpc_errors": 6636,
+ "rpc_calls": 119183,
+ "logs": 6247,
+ "bets": 2738,
+ "tx": 2738,
+ "heads": 38730,
+ "pool_snaps": 3547,
+ "max_poll_gap_s": 5.59,
+ "max_block_lag": 25,
+ "price": {
+  "binance_vision": {
+   "msgs": 107196,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null
+  },
+  "okx": {
+   "msgs": 4843,
+   "connects": 2,
+   "fails": 1,
+   "last_error": "Connection to remote host was lost.",
+   "idle": 1147
+  },
+  "bybit": {
+   "msgs": 9072,
+   "connects": 2,
+   "fails": 3,
+   "last_error": "Handshake status 502 Bad Gateway -+-+- {'content-type': 'text/html', 'content-length': '122', 'connection': 'close', 'server': 'awselb/2.0', 'date': '",
+   "idle": 802
+  },
+  "gate": {
+   "msgs": 7648,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 177
+  }
+ },
+ "errors": [
+  "03:05:32 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 138071749, head 138071724'}",
+  "03:05:39 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 138071764, head 138071732'}",
+  "03:06:47 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 138071914, head 138071908'}",
+  "03:21:53 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "05:51:04 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 138093810, head 138093803'}",
+  "05:51:08 chain: eth_getLogs failed: {'code': -32005, 'message': 'limit exceeded'}",
+  "05:51:34 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "05:52:39 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "05:54:24 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 138094254, head 138094234'}",
+  "05:55:37 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 138094415, head 138094390'}",
+  "05:56:21 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "06:01:26 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "06:01:36 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 138095213, head 138095197'}",
+  "06:17:48 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 138097373, head 138097341'}",
+  "06:19:02 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 138097539, head 138097524'}",
+  "06:19:32 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 138097605, head 138097590'}",
+  "06:19:39 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 138097620, head 138097606'}",
+  "06:20:59 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 138097797, head 138097789'}",
+  "06:33:10 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 138099420, head 138099398'}",
+  "06:33:14 chain: eth_getLogs failed: {'code': -32005, 'message': 'limit exceeded'}"
+ ],
+ "rounds_started": 70,
+ "run": "20261208T004830_2745",
+ "proxy": "0x0567f2323251f0aab15c8dfb1967e4e8a7d42aee",
+ "aggregator": "0xa6e8fee84f9bd528ad71917c9ddbb1fd3214f280",
+ "minutes": 345.0,
+ "ended": "2026-12-08T06:33:33.898609+00:00"
+}
