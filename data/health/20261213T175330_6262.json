@@ -1,0 +1,51 @@
+{
+ "started": "2026-12-13T17:53:30.366104+00:00",
+ "rpc_errors": 1110,
+ "rpc_calls": 111406,
+ "logs": 6148,
+ "bets": 2684,
+ "tx": 2684,
+ "heads": 43432,
+ "pool_snaps": 3175,
+ "max_poll_gap_s": 5.57,
+ "max_block_lag": 13,
+ "price": {
+  "binance_vision": {
+   "msgs": 48003,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 50
+  },
+  "okx": {
+   "msgs": 1966,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 1547
+  },
+  "bybit": {
+   "msgs": 3197,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 1456
+  },
+  "gate": {
+   "msgs": 4831,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 222
+  }
+ },
+ "errors": [
+  "19:01:31 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 139158343, head 139158341'}"
+ ],
+ "rounds_started": 69,
+ "run": "20261213T175330_6262",
+ "proxy": "0x0567f2323251f0aab15c8dfb1967e4e8a7d42aee",
+ "aggregator": "0xa6e8fee84f9bd528ad71917c9ddbb1fd3214f280",
+ "minutes": 345.0,
+ "ended": "2026-12-13T23:38:33.704925+00:00"
+}
