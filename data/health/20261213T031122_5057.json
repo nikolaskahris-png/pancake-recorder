@@ -1,0 +1,65 @@
+{
+ "started": "2026-12-13T03:11:22.000046+00:00",
+ "rpc_errors": 1527,
+ "rpc_calls": 97594,
+ "logs": 5925,
+ "bets": 2537,
+ "tx": 2537,
+ "heads": 40470,
+ "pool_snaps": 2853,
+ "max_poll_gap_s": 14.44,
+ "max_block_lag": 32,
+ "price": {
+  "binance_vision": {
+   "msgs": 69587,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 22
+  },
+  "okx": {
+   "msgs": 3150,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 1381
+  },
+  "bybit": {
+   "msgs": 3815,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 1352
+  },
+  "gate": {
+   "msgs": 5052,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 224
+  }
+ },
+ "errors": [
+  "05:00:56 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 139046342, head 139046329'}",
+  "05:03:43 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 139046714, head 139046713'}",
+  "05:13:29 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 139048016, head 139047983'}",
+  "05:13:34 chain: eth_getLogs failed: {'code': -32005, 'message': 'limit exceeded'}",
+  "05:29:50 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 139050196, head 139050186'}",
+  "05:30:11 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 139050242, head 139050197'}",
+  "05:30:29 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 139050281, head 139050228'}",
+  "05:30:54 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 139050335, head 139050325'}",
+  "06:11:37 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 139055764, head 139055758'}",
+  "07:00:32 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 139062284, head 139062283'}",
+  "07:01:14 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 139062376, head 139062356'}",
+  "07:03:03 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 139062621, head 139062607'}",
+  "07:31:17 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 139066384, head 139066381'}",
+  "07:40:27 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 139067606, head 139067600'}",
+  "08:11:31 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 139071745, head 139071739'}"
+ ],
+ "rounds_started": 69,
+ "run": "20261213T031122_5057",
+ "proxy": "0x0567f2323251f0aab15c8dfb1967e4e8a7d42aee",
+ "aggregator": "0xa6e8fee84f9bd528ad71917c9ddbb1fd3214f280",
+ "minutes": 345.0,
+ "ended": "2026-12-13T08:56:25.382332+00:00"
+}
