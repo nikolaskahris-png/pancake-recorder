@@ -1,0 +1,60 @@
+{
+ "started": "2026-12-17T20:43:43.564161+00:00",
+ "rpc_errors": 2771,
+ "rpc_calls": 91164,
+ "logs": 7174,
+ "bets": 3268,
+ "tx": 3268,
+ "heads": 35813,
+ "pool_snaps": 3213,
+ "max_poll_gap_s": 17.46,
+ "max_block_lag": 97,
+ "price": {
+  "binance_vision": {
+   "msgs": 41327,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 50
+  },
+  "okx": {
+   "msgs": 6137,
+   "connects": 2,
+   "fails": 1,
+   "last_error": "Connection to remote host was lost.",
+   "idle": 1147
+  },
+  "bybit": {
+   "msgs": 7237,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 1069
+  },
+  "gate": {
+   "msgs": 9347,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 177
+  }
+ },
+ "errors": [
+  "01:59:02 chain: eth_getLogs failed: HTTPSConnectionPool(host='bsc-rpc.publicnode.com', port=443): Read timed out. (read timeout=6)",
+  "01:59:12 chain: eth_getLogs failed: {'code': -32005, 'message': 'limit exceeded'}",
+  "01:59:33 chain: eth_getLogs failed: {'code': -32005, 'message': 'limit exceeded'}",
+  "01:59:51 chain: eth_getLogs failed: HTTPSConnectionPool(host='bsc-rpc.publicnode.com', port=443): Read timed out. (read timeout=6)",
+  "02:00:01 chain: eth_getLogs failed: {'code': -32005, 'message': 'limit exceeded'}",
+  "02:00:12 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "02:01:21 chain: eth_getLogs failed: HTTPSConnectionPool(host='bsc-rpc.publicnode.com', port=443): Read timed out. (read timeout=6)",
+  "02:03:21 chain: eth_getLogs failed: {'code': -32005, 'message': 'limit exceeded'}",
+  "02:03:39 chain: eth_getLogs failed: {'code': -32005, 'message': 'limit exceeded'}",
+  "02:03:57 chain: eth_getLogs failed: HTTPSConnectionPool(host='bsc-rpc.publicnode.com', port=443): Read timed out. (read timeout=6)"
+ ],
+ "rounds_started": 69,
+ "run": "20261217T204343_2398",
+ "proxy": "0x0567f2323251f0aab15c8dfb1967e4e8a7d42aee",
+ "aggregator": "0xa6e8fee84f9bd528ad71917c9ddbb1fd3214f280",
+ "minutes": 345.0,
+ "ended": "2026-12-18T02:28:46.946449+00:00"
+}
