@@ -1,0 +1,58 @@
+{
+ "started": "2026-12-19T14:43:32.875557+00:00",
+ "rpc_errors": 6657,
+ "rpc_calls": 82529,
+ "logs": 6012,
+ "bets": 2629,
+ "tx": 2629,
+ "heads": 27177,
+ "pool_snaps": 2738,
+ "max_poll_gap_s": 11.55,
+ "max_block_lag": 141,
+ "price": {
+  "binance_vision": {
+   "msgs": 41342,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 36
+  },
+  "okx": {
+   "msgs": 8700,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 996
+  },
+  "bybit": {
+   "msgs": 3937,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 1274
+  },
+  "gate": {
+   "msgs": 5757,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 495
+  }
+ },
+ "errors": [
+  "16:04:54 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 140285906, head 140285904'}",
+  "16:04:59 chain: eth_getLogs failed: {'code': -32005, 'message': 'limit exceeded'}",
+  "16:05:15 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 140285956, head 140285937'}",
+  "16:05:24 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 140285977, head 140285974'}",
+  "16:05:43 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 140286018, head 140286007'}",
+  "16:05:55 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 140286045, head 140286044'}",
+  "16:07:55 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 140286309, head 140286292'}",
+  "17:27:17 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 140296889, head 140296888'}"
+ ],
+ "rounds_started": 69,
+ "run": "20261219T144332_2517",
+ "proxy": "0x0567f2323251f0aab15c8dfb1967e4e8a7d42aee",
+ "aggregator": "0xa6e8fee84f9bd528ad71917c9ddbb1fd3214f280",
+ "minutes": 345.0,
+ "ended": "2026-12-19T20:28:36.255738+00:00"
+}
