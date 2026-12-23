@@ -1,0 +1,52 @@
+{
+ "started": "2026-12-23T16:00:37.782860+00:00",
+ "rpc_errors": 9014,
+ "rpc_calls": 84712,
+ "logs": 6391,
+ "bets": 2813,
+ "tx": 2811,
+ "heads": 29596,
+ "pool_snaps": 3174,
+ "max_poll_gap_s": 11.39,
+ "max_block_lag": 29,
+ "price": {
+  "binance_vision": {
+   "msgs": 39970,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 32
+  },
+  "okx": {
+   "msgs": 6037,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 1019
+  },
+  "bybit": {
+   "msgs": 4008,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 1241
+  },
+  "gate": {
+   "msgs": 4990,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 497
+  }
+ },
+ "errors": [
+  "16:30:31 chain: eth_getLogs failed: {'message': 'Temporary internal error. Please retry, trace-id: 5865d638a566e50f5a8fb9fb79e7b93b', 'code': 19}",
+  "16:41:46 chain: eth_getLogs failed: HTTPSConnectionPool(host='bsc-rpc.publicnode.com', port=443): Read timed out. (read timeout=6)"
+ ],
+ "rounds_started": 69,
+ "run": "20261223T160037_1306",
+ "proxy": "0x0567f2323251f0aab15c8dfb1967e4e8a7d42aee",
+ "aggregator": "0xa6e8fee84f9bd528ad71917c9ddbb1fd3214f280",
+ "minutes": 345.0,
+ "ended": "2026-12-23T21:45:41.139560+00:00"
+}
