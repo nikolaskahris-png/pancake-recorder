@@ -1,0 +1,53 @@
+{
+ "started": "2026-12-25T08:53:20.751290+00:00",
+ "rpc_errors": 11073,
+ "rpc_calls": 84068,
+ "logs": 6447,
+ "bets": 2734,
+ "tx": 2734,
+ "heads": 28854,
+ "pool_snaps": 2734,
+ "max_poll_gap_s": 6.94,
+ "max_block_lag": 13,
+ "price": {
+  "binance_vision": {
+   "msgs": 66635,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 9
+  },
+  "okx": {
+   "msgs": 7509,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 964
+  },
+  "bybit": {
+   "msgs": 9894,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 965
+  },
+  "gate": {
+   "msgs": 19202,
+   "connects": 4,
+   "fails": 3,
+   "last_error": "'price'",
+   "idle": 402
+  }
+ },
+ "errors": [
+  "13:25:59 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 141416210, head 141416204'}",
+  "13:26:06 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 141416225, head 141416204'}",
+  "14:00:23 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}"
+ ],
+ "rounds_started": 69,
+ "run": "20261225T085320_1160",
+ "proxy": "0x0567f2323251f0aab15c8dfb1967e4e8a7d42aee",
+ "aggregator": "0xa6e8fee84f9bd528ad71917c9ddbb1fd3214f280",
+ "minutes": 345.0,
+ "ended": "2026-12-25T14:38:24.096832+00:00"
+}
