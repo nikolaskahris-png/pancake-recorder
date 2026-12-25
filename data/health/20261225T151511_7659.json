@@ -1,0 +1,51 @@
+{
+ "started": "2026-12-25T15:15:11.628605+00:00",
+ "rpc_errors": 14709,
+ "rpc_calls": 87523,
+ "logs": 6113,
+ "bets": 2567,
+ "tx": 2567,
+ "heads": 26926,
+ "pool_snaps": 3235,
+ "max_poll_gap_s": 4.43,
+ "max_block_lag": 11,
+ "price": {
+  "binance_vision": {
+   "msgs": 24692,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 93
+  },
+  "okx": {
+   "msgs": 3032,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 1315
+  },
+  "bybit": {
+   "msgs": 6177,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 1188
+  },
+  "gate": {
+   "msgs": 8274,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 494
+  }
+ },
+ "errors": [
+  "15:49:11 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}"
+ ],
+ "rounds_started": 69,
+ "run": "20261225T151511_7659",
+ "proxy": "0x0567f2323251f0aab15c8dfb1967e4e8a7d42aee",
+ "aggregator": "0xa6e8fee84f9bd528ad71917c9ddbb1fd3214f280",
+ "minutes": 345.0,
+ "ended": "2026-12-25T21:00:14.922012+00:00"
+}
