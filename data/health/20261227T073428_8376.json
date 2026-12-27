@@ -1,0 +1,72 @@
+{
+ "started": "2026-12-27T07:34:28.407310+00:00",
+ "rpc_errors": 13155,
+ "rpc_calls": 82651,
+ "logs": 6275,
+ "bets": 2636,
+ "tx": 2636,
+ "heads": 26464,
+ "pool_snaps": 2997,
+ "max_poll_gap_s": 5.68,
+ "max_block_lag": 14,
+ "price": {
+  "binance_vision": {
+   "msgs": 47967,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 19
+  },
+  "okx": {
+   "msgs": 5010,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 1042
+  },
+  "bybit": {
+   "msgs": 2653,
+   "connects": 5,
+   "fails": 4,
+   "last_error": "Connection to remote host was lost.",
+   "idle": 1483
+  },
+  "gate": {
+   "msgs": 15550,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 511
+  }
+ },
+ "errors": [
+  "11:10:33 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "11:19:36 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 141783184, head 141783091'}",
+  "11:22:19 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 141783543, head 141783474'}",
+  "11:24:09 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "11:27:35 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "11:31:07 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 141784715, head 141784684'}",
+  "11:33:33 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 141785042, head 141785029'}",
+  "11:34:27 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "11:35:15 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "11:36:15 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 141785402, head 141785379'}",
+  "11:38:33 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 141785709, head 141785659'}",
+  "11:42:31 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "11:44:17 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "11:44:30 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 141786502, head 141786463'}",
+  "11:44:37 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 141786519, head 141786463'}",
+  "11:46:07 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 141786718, head 141786673'}",
+  "11:50:02 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 141787240, head 141787199'}",
+  "11:51:09 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "11:51:32 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 141787441, head 141787373'}",
+  "11:53:38 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 141787720, head 141787619'}",
+  "11:55:41 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 141787994, head 141787899'}",
+  "12:16:36 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 141790780, head 141790663'}"
+ ],
+ "rounds_started": 72,
+ "run": "20261227T073428_8376",
+ "proxy": "0x0567f2323251f0aab15c8dfb1967e4e8a7d42aee",
+ "aggregator": "0xa6e8fee84f9bd528ad71917c9ddbb1fd3214f280",
+ "minutes": 345.0,
+ "ended": "2026-12-27T13:19:31.763145+00:00"
+}
