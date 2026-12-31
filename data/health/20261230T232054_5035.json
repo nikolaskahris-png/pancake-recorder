@@ -1,0 +1,49 @@
+{
+ "started": "2026-12-30T23:20:54.358872+00:00",
+ "rpc_errors": 8232,
+ "rpc_calls": 79637,
+ "logs": 6142,
+ "bets": 2587,
+ "tx": 2587,
+ "heads": 28356,
+ "pool_snaps": 2674,
+ "max_poll_gap_s": 10.28,
+ "max_block_lag": 20,
+ "price": {
+  "binance_vision": {
+   "msgs": 73370,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 7
+  },
+  "okx": {
+   "msgs": 15337,
+   "connects": 2,
+   "fails": 1,
+   "last_error": "Connection to remote host was lost.",
+   "idle": 520
+  },
+  "bybit": {
+   "msgs": 9056,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 903
+  },
+  "gate": {
+   "msgs": 8387,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 391
+  }
+ },
+ "errors": [],
+ "rounds_started": 69,
+ "run": "20261230T232054_5035",
+ "proxy": "0x0567f2323251f0aab15c8dfb1967e4e8a7d42aee",
+ "aggregator": "0xa6e8fee84f9bd528ad71917c9ddbb1fd3214f280",
+ "minutes": 345.0,
+ "ended": "2026-12-31T05:05:57.745867+00:00"
+}
