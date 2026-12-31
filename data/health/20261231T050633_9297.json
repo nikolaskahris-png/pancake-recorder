@@ -1,0 +1,59 @@
+{
+ "started": "2026-12-31T05:06:33.002326+00:00",
+ "rpc_errors": 19606,
+ "rpc_calls": 91681,
+ "logs": 6015,
+ "bets": 2611,
+ "tx": 2611,
+ "heads": 24408,
+ "pool_snaps": 3620,
+ "max_poll_gap_s": 4.4,
+ "max_block_lag": 13,
+ "price": {
+  "binance_vision": {
+   "msgs": 49268,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 9
+  },
+  "okx": {
+   "msgs": 6684,
+   "connects": 2,
+   "fails": 1,
+   "last_error": "Connection to remote host was lost.",
+   "idle": 875
+  },
+  "bybit": {
+   "msgs": 6532,
+   "connects": 2,
+   "fails": 1,
+   "last_error": "Connection to remote host was lost.",
+   "idle": 1166
+  },
+  "gate": {
+   "msgs": 8426,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 454
+  }
+ },
+ "errors": [
+  "05:16:10 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "05:42:54 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "05:53:12 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "07:06:46 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "07:10:51 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "08:17:50 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "08:54:00 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "09:33:04 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "10:34:55 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}"
+ ],
+ "rounds_started": 69,
+ "run": "20261231T050633_9297",
+ "proxy": "0x0567f2323251f0aab15c8dfb1967e4e8a7d42aee",
+ "aggregator": "0xa6e8fee84f9bd528ad71917c9ddbb1fd3214f280",
+ "minutes": 345.0,
+ "ended": "2026-12-31T10:51:36.262019+00:00"
+}
