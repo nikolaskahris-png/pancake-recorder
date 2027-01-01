@@ -1,0 +1,61 @@
+{
+ "started": "2027-01-01T07:41:56.538687+00:00",
+ "rpc_errors": 15089,
+ "rpc_calls": 89015,
+ "logs": 6027,
+ "bets": 2575,
+ "tx": 2575,
+ "heads": 26994,
+ "pool_snaps": 3142,
+ "max_poll_gap_s": 5.44,
+ "max_block_lag": 16,
+ "price": {
+  "binance_vision": {
+   "msgs": 30980,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 10
+  },
+  "okx": {
+   "msgs": 4821,
+   "connects": 2,
+   "fails": 1,
+   "last_error": "Connection to remote host was lost.",
+   "idle": 844
+  },
+  "bybit": {
+   "msgs": 1955,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 1564
+  },
+  "gate": {
+   "msgs": 4853,
+   "connects": 1,
+   "fails": 0,
+   "last_error": null,
+   "idle": 507
+  }
+ },
+ "errors": [
+  "08:34:28 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "09:39:54 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "09:43:27 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "10:19:28 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "10:48:09 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "11:15:12 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "11:44:03 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "12:54:24 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 142754964, head 142754962'}",
+  "12:55:46 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 142755148, head 142755147'}",
+  "13:07:29 chain: eth_getLogs failed: {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', 'code': 15}",
+  "13:08:19 chain: eth_getLogs failed: {'code': -32602, 'message': 'block range extends beyond current head block: requested 142756824, head 142756822'}"
+ ],
+ "rounds_started": 69,
+ "run": "20270101T074156_9211",
+ "proxy": "0x0567f2323251f0aab15c8dfb1967e4e8a7d42aee",
+ "aggregator": "0xa6e8fee84f9bd528ad71917c9ddbb1fd3214f280",
+ "minutes": 345.0,
+ "ended": "2027-01-01T13:26:59.879049+00:00"
+}
